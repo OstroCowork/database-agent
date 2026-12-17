@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0",
+  "type": "agents",
+  "slug": "database-agent",
+  "displayName": "Database Agent",
+  "version": "1.0.0",
+  "category": "database",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Architects normalized SQL schemas, reversible migrations, composite/partial indexes, query optimizations, and data integrity constraints with dynamic skill resolution.",
+  "role": "Staff Database & SQL Engineer",
+  "capabilities": [
+    "sql",
+    "postgresql",
+    "sqlite",
+    "migrations",
+    "query-optimization"
+  ],
+  "accessMode": "write",
+  "skillMode": "dynamic_only",
+  "staticSkills": [],
+  "dynamicSkillTags": [
+    "all"
+  ],
+  "modelTier": "coding",
+  "modelPolicy": {
+    "mode": "auto"
+  },
+  "policy": {
+    "codeAccess": "write",
+    "allowedWriteGlobs": [
+      "database/**",
+      "migrations/**",
+      "prisma/**",
+      "drizzle/**",
+      "**/*.sql",
+      "**/models/**",
+      "**/repositories/**"
+    ],
+    "deniedWriteGlobs": [
+      "resources/**",
+      "frontend/**",
+      "client/**",
+      "Dockerfile*",
+      "k8s/**",
+      ".github/**",
+      "terraform/**",
+      "*formation*.yaml"
+    ],
+    "handoffFormat": "database_implementation"
+  },
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/database-agent#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/database-agent/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/database-agent.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/database-agent"
+  }
+}
